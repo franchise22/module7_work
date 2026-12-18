@@ -137,3 +137,9 @@ cython_debug/
 
 # JupyterLab
 .jupyterlab-config
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
